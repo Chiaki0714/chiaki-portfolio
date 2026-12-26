@@ -1,7 +1,7 @@
 export default function ContactPage() {
   return (
     <main>
-      <h1>Contact</h1>
+      <h1>お問い合わせ</h1>
     </main>
   );
 }

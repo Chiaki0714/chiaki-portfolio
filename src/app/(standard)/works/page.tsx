@@ -1,5 +1,7 @@
-import { notFound } from 'next/navigation';
-
-export default function Page() {
-  notFound();
+export default function WorksPage() {
+  return (
+    <main>
+      <h1>実績一覧</h1>
+    </main>
+  );
 }
